@@ -25,7 +25,7 @@ const __dirname = dirname(__filename);
 dotenv.config({ path: join(__dirname, ".env") });
 
 const MONGODB_URI =
-  process.env.MONGODB_URI || "MONGODB_URI=mongodb+srv://portfolio_user:Sumit123@cluster1.hmg5yzi.mongodb.net/?appName=Cluster1"; 
+  process.env.MONGODB_URI || "mongodb://localhost:27017/portfolio";
 
 // Debug: Check if env variables are loaded
 console.log("Loading .env from:", join(__dirname, ".env"));
